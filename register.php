@@ -41,7 +41,7 @@ body{
 <div class="card shadow-lg p-4" style="width:900px;">
 <h3 class="text-center text-primary mb-4">Registration Form</h3>
 
-<form method="post" action="SaveToFile.php" class="needs-validation" novalidate>
+<form method="post" action="save.php" class="needs-validation" novalidate>
 
 <div class="row">
 
